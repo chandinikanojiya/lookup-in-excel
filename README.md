@@ -1,9 +1,10 @@
 # Lookup in Excel
 
-This repository contains an Excel workbook for practicing lookup formulas with order data.
+This repository contains Excel workbooks for practicing lookup formulas with order data. Use a lookup value to find matching order information.
 
-## Workbook
+## Workbooks
 
-- `orders.xlsx` — use lookup formulas to find matching information for an order using a lookup value.
+- `orders.xlsx` — the original orders workbook for lookup formula practice.
+- `orders-2.xlsx` — the latest copy of the orders workbook, added separately.
 
-Open the workbook in Microsoft Excel to review the lookup formula practice.
+Open either workbook in Microsoft Excel to review the lookup formula practice.
